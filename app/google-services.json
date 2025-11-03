@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "1066745072243",
+    "project_id": "investarisq",
+    "storage_bucket": "investarisq.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:1066745072243:android:387436065846ef693b7806",
+        "android_client_info": {
+          "package_name": "com.example.investarisq"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyApF6MFzvuWwx1gNlMOR26MLhVQXDor_lA"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
